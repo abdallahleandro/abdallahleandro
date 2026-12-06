@@ -5,7 +5,7 @@
 
 ---
 
-# 👨‍💻 Desenvolvedor Full Stack | QA & Qualidade de Software
+# Desenvolvedor Full Stack | QA & Qualidade de Software
 
 Profissional de TI com mais de **14 anos de experiência**, construindo uma trajetória baseada em **resolução de problemas, troubleshooting, análise de causa, suporte técnico e melhoria contínua**.
 
