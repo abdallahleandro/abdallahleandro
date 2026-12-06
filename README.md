@@ -8,6 +8,7 @@ Profissional de TI com mais de 14 anos de experiência em resolução de problem
 - **Email:** leandroabdallah@gmail.com
 
 📍 Canoas/RS — Brasil | 🌎 Disponível para oportunidades Remotas | Híbridas | Presenciais
+
 ---
 
 ## 🎯 Sobre Mim & Objetivo
