@@ -17,20 +17,16 @@ Meu objetivo é consolidar uma carreira que combine desenvolvimento de software,
 
 > *"Desenvolver soluções é importante. Garantir que elas funcionem como esperado também."*
 
-<details>
-  <summary><b>👉 Clique para ler minha trajetória completa e formação</b></summary>
-  <br>
-  
-  Minha experiência em suporte técnico contribui para uma visão orientada à investigação de problemas, identificação de causas, análise de cenários e busca por soluções eficientes — competências que aplico tanto no desenvolvimento quanto nos processos de qualidade.
-  
-  **🎓 Formação:**
-  - Análise e Desenvolvimento de Sistemas — Unilasalle
-  - Formação Full Stack — Rocketseat
-  - Formação e estudos em QA / Quality Assurance — Qazando
-  
-  **💡 Filosofia de trabalho:**
-  Minha experiência em suporte técnico me ensinou a entender problemas, investigar suas causas e buscar soluções. Hoje, estou levando essa experiência para o desenvolvimento de software, criando aplicações com foco em organização, confiabilidade e experiência do usuário. Busco uma oportunidade Júnior onde possa aplicar minha experiência profissional anterior junto aos conhecimentos adquiridos.
-</details>
+**🔍 Visão Orientada à Qualidade:**
+  Minha bagagem em suporte técnico e troubleshooting me proporcionou uma habilidade natural para investigação de problemas, análise de causa raiz e identificação de cenários de falha. Como desenvolvedor, essa vivência me permite compreender a arquitetura do software; como QA, ela me capacita a quebrar o sistema de forma estruturada, documentando bugs com clareza e propondo soluções eficientes junto ao time de desenvolvimento.
+
+  **🎓 Formação e Capacitação:**
+  - **Análise e Desenvolvimento de Sistemas** — Unilasalle
+  - **Formação Full Stack** — Rocketseat (Compreensão prática de como o código é construído)
+  - **Formação e estudos em QA / Quality Assurance** — Qazando (Foco em testes de software e automação)
+
+  **💡 Filosofia de Trabalho:**
+  Busco uma oportunidade como QA Júnior onde eu possa unir minha experiência anterior com as práticas modernas de qualidade. Meu grande diferencial é ter o "olhar de desenvolvedor" para criar testes mais precisos, e o "olhar de suporte" para me colocar no lugar do usuário final, garantindo que as aplicações atendam à experiência esperada.
 
 ---
 
