@@ -1,6 +1,6 @@
-# Leandro Abdallah
+![GitHub Repo Banner](https://ghrb.waren.build/render/banner?header=Leandro+Abdallah&subheader=Desenvolvedor+Full+Stack+%7C+QA+%26+Qualidade+de+Software&bg=00000000&color=FFFFFF&headerfont=Roboto&subheaderfont=Kinewave&support)
 
-**Desenvolvedor Full Stack | QA & Qualidade de Software**
+
 
 Profissional de TI com mais de 14 anos de experiência em resolução de problemas, análise de causa raiz e suporte técnico. Atualmente, direciono essa bagagem para o desenvolvimento de software e para a garantia de qualidade (QA), atuando na construção de aplicações robustas e na implementação de processos que assegurem a confiabilidade das entregas. Minha vivência em troubleshooting agrega uma visão investigativa e orientada a soluções, aplicada tanto no desenvolvimento quanto na validação de software.
 
