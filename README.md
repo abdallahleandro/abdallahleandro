@@ -2,13 +2,12 @@
 
 **Desenvolvedor Full Stack | QA & Qualidade de Software**
 
-Profissional de TI com mais de 14 anos de experiência, construindo uma trajetória baseada em resolução de problemas, troubleshooting, análise de causa e melhoria contínua. Atualmente, direciono essa experiência para o desenvolvimento de software e qualidade de software.
+Profissional de TI com mais de 14 anos de experiência em resolução de problemas, análise de causa raiz e suporte técnico. Atualmente, direciono essa bagagem para o desenvolvimento de software e para a garantia de qualidade (QA), atuando na construção de aplicações robustas e na implementação de processos que assegurem a confiabilidade das entregas. Minha vivência em troubleshooting agrega uma visão investigativa e orientada a soluções, aplicada tanto no desenvolvimento quanto na validação de software.
 
-📍 Canoas/RS — Brasil | 🌎 Disponível para oportunidades Remotas | Híbridas | Presenciais
-
-- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/leandroabdallah/)
+- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/abdallahleandro)
 - **Email:** leandroabdallah@gmail.com
 
+📍 Canoas/RS — Brasil | 🌎 Disponível para oportunidades Remotas | Híbridas | Presenciais
 ---
 
 ## 🎯 Sobre Mim & Objetivo
