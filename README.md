@@ -88,7 +88,7 @@ Contribuo como QA Volunteer no Fedora Project, testando funcionalidades antes do
   <br><br>
   <b>Funcionalidades:</b> Seleção aleatória de palavras, Sistema de dicas, Controle de tentativas, Sistema de pontuação, Validação de letras, Componentização da interface, CSS Modules.
   <br><br>
-  <a href="(https://github.com/abdallahleandro/Projeto_Adivinhe)">👉 Acessar o Repositório</a>
+  <a href="https://github.com/abdallahleandro/Projeto_Adivinhe">👉 Acessar o Repositório</a>
 </details>
 
 <details>
@@ -97,6 +97,8 @@ Contribuo como QA Volunteer no Fedora Project, testando funcionalidades antes do
   <b>Restaurant Orders API:</b> API REST para gerenciamento de mesas, pedidos e produtos. (Node.js, TypeScript, Express, Knex, SQLite, Zod). Destaques: Modelagem relacional, Migrations, Seeds, Foreign Keys.
   <br><br>
   <b>Support Ticket API:</b> API para gerenciamento de chamados de suporte. (Node.js, JavaScript, Insomnia). Destaques: HTTP, Streams, Buffers, CRUD, Persistência em JSON.
+  <br><br>
+  <a href="https://github.com/abdallahleandro/Restaurant_API">👉 Acessar o Repositório</a>
 </details>
 
 ---
