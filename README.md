@@ -6,6 +6,9 @@ Profissional de TI com mais de 14 anos de experiência, construindo uma trajetó
 
 📍 Canoas/RS — Brasil | 🌎 Disponível para oportunidades Remotas | Híbridas | Presenciais
 
+- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/leandroabdallah/)
+- **Email:** leandroabdallah@gmail.com
+
 ---
 
 ## 🎯 Sobre Mim & Objetivo
@@ -133,9 +136,3 @@ Contribuo como QA Volunteer no Fedora Project, testando funcionalidades antes do
 
 ---
 
-## 📫 Contato
-
-⭐ Se algum dos meus projetos chamou sua atenção, fique à vontade para explorar os repositórios ou entrar em contato!
-
-- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/leandroabdallah/)
-- **Email:** leandroabdallah@gmail.com
