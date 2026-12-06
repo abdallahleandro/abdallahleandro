@@ -4,7 +4,7 @@
 
 Profissional de TI com mais de 14 anos de experiência em resolução de problemas, análise de causa raiz e suporte técnico. Atualmente, direciono essa bagagem para o desenvolvimento de software e para a garantia de qualidade (QA), atuando na construção de aplicações robustas e na implementação de processos que assegurem a confiabilidade das entregas. Minha vivência em troubleshooting agrega uma visão investigativa e orientada a soluções, aplicada tanto no desenvolvimento quanto na validação de software.
 
-- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/abdallahleandro)
+- **LinkedIn:** [Leandro Abdallah](https://www.linkedin.com/in/leandroabdallah/)
 - **Email:** leandroabdallah@gmail.com
 
 📍 Canoas/RS — Brasil | 🌎 Disponível para oportunidades Remotas | Híbridas | Presenciais
