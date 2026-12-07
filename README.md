@@ -1,4 +1,4 @@
-![GitHub Repo Banner](https://ghrb.waren.build/render/banner?header=Leandro+Abdallah&subheader=Desenvolvedor+Full+Stack+%7C+QA+%26+Qualidade+de+Software&bg=00000000&color=FFFFFF&headerfont=Roboto&subheaderfont=Kinewave&support)
+![GitHub Repo Banner](https://ghrb.waren.build/render/banner?header=Leandro+Abdallah&subheader=QA+%26+Qualidade+de+Software&bg=00000000&color=FFFFFF&headerfont=Roboto&subheaderfont=Kinewave&support)
 
 
 
