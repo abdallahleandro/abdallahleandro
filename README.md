@@ -48,9 +48,9 @@ Contribuo como QA Volunteer no Fedora Project, testando funcionalidades antes do
 Aplicando na prática os conhecimentos da trilha **QA Starter da Qazando**, com foco em automação de testes Web e de API, gestão de testes e boas práticas de mercado.
 
 *   **QA Starter Portfolio:** Automação E2E (Web) e de API com CodeceptJS, Playwright e BDD.
-    *   Tecnologias: JavaScript, CodeceptJS, Playwright, REST, Gherkin.
-    *   Gestão de Testes: Jira e Qase (com documentação e rastreabilidade).
-    *   CI/CD: Pipeline no GitHub Actions para execução contínua.
+    *   **Tecnologias:** JavaScript, CodeceptJS, Playwright, REST, Gherkin.
+    *   **Gestão de Testes:** Jira e Qase (com documentação e rastreabilidade).
+    *   **CI/CD:** Pipeline no GitHub Actions para execução contínua.
     *   👉 [Acessar o Repositório do Projeto](https://github.com/abdallahleandro/qa-starter-portfolio)
 
 ---
