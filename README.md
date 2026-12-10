@@ -131,18 +131,33 @@ Aplicando na prática os conhecimentos da trilha **QA Starter da Qazando**, com 
 <details>
   <summary><b>🧪 QA & Qualidade de Software</b></summary>
   <br>
-  Atualmente ampliando minha atuação para a área de Quality Assurance.
-  <br><br>
-  <b>Estudos e Práticas:</b> Testes de software (funcionais, exploratórios, de API, de regressão), Identificação e documentação de bugs, Casos de teste e cenários, Análise de requisitos, Validação de funcionalidades, Qualidade de software, Automação de testes.
-  <br><br>
-  <b>Ferramentas e Testes Automatizados:</b> Jest, Supertest, Postman, Testes end-to-end, Critérios e expectativas de testes.
+  
+  **Automação E2E (Web):** CodeceptJS, Playwright, Selenium (conceitos).
+  
+  **Automação de API:** CodeceptJS (REST), Postman, JSONPlaceholder.
+  
+  **Metodologia:** BDD (Behavior-Driven Development) com Gherkin.
+  
+  **Gestão de Testes:** Jira, Qase, Casos de Teste e Bug Reports.
+  
+  **Fundamentos:** Testes funcionais, exploratórios, de regressão, análise de requisitos e ciclo de vida do teste.
 </details>
 
+
 <details>
-  <summary><b>📚 O que estou estudando no momento</b></summary>
+  <summary>📚 O que estou estudando no momento</summary>
   <br>
-  Aprofundamento em Desenvolvimento Backend com Node.js, React, TypeScript, APIs REST, Banco de dados relacionais, Docker, Boas práticas de desenvolvimento, Arquitetura, Deploy, Testes automatizados (Jest, Supertest), Testes de API, QA e Automação de testes.
+  
+  **Aprimoramento em QA:** Refatoração de testes com Page Object Model (POM).
+  
+  **CI/CD:** Pipelines avançados com GitHub Actions.
+  
+  **Desenvolvimento:** Node.js, TypeScript e React (Aprofundamento Full Stack).
+  
+  **Testes de Performance:** Introdução a ferramentas como K6 ou JMeter.
+  
 </details>
+
 
 ---
 
