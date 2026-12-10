@@ -23,7 +23,7 @@ Meu objetivo é consolidar uma carreira que combine desenvolvimento de software,
   **🎓 Formação e Capacitação:**
   - **Análise e Desenvolvimento de Sistemas** — Unilasalle
   - **Formação Full Stack** — Rocketseat (Compreensão prática de como o código é construído)
-  - **Formação e estudos em QA / Quality Assurance** — Qazando (Foco em testes de software e automação)
+  - **Formação e estudos em QA / Quality Assurance** — Qazando (Foco em testes de software, automação WEB/API, BDD, Jira e Qase)
 
   **💡 Filosofia de Trabalho:**
   Busco uma oportunidade como QA Júnior onde eu possa unir minha experiência anterior com as práticas modernas de qualidade. Meu grande diferencial é ter o "olhar de desenvolvedor" para criar testes mais precisos, e o "olhar de suporte" para me colocar no lugar do usuário final, garantindo que as aplicações atendam à experiência esperada.
