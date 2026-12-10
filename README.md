@@ -51,7 +51,7 @@ Aplicando na prática os conhecimentos da trilha **QA Starter da Qazando**, com 
     *   **Tecnologias:** JavaScript, CodeceptJS, Playwright, REST, Gherkin.
     *   **Gestão de Testes:** Jira e Qase (com documentação e rastreabilidade).
     *   **CI/CD:** Pipeline no GitHub Actions para execução contínua.
-    *   👉 [Acessar o Repositório do Projeto](https://github.com/abdallahleandro/qa-starter-portfolio)
+   🔗  **[Acessar o Repositório do Projeto](https://github.com/abdallahleandro/qa-starter-portfolio)**
 
 ---
 
