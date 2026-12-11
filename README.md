@@ -147,7 +147,7 @@ Aplicando na prática os conhecimentos da trilha **QA Starter da Qazando**, com 
 
 
 <details>
-  <summary>📚 O que estou estudando no momento</summary>
+  <summary><b>📚 O que estou estudando no momento</b></summary>
   <br>
   
   **Aprimoramento em QA:** Refatoração de testes com Page Object Model (POM).
